@@ -74,6 +74,7 @@
 | Skill | 描述 |
 |-------|------|
 | [mcd-cn](https://github.com/openclaw/skills/tree/main/skills/ryanchen01/mcd-cn/SKILL.md) | 查询麦当劳中国活动日历、优惠券 |
+| [zitieku-print](https://clawhub.ai/bryancat/skills/zitieku-print) | ✍️ 字帖库 AI 练字助手：一句话生成姓名、拼音田字格/米字格、笔顺、古诗与英文四线格等 24 种可打印 A4 字帖（[字帖库](https://www.zitieku.com/ai-zitie.html)，`clawhub install bryancat/zitieku-print`） |
 
 ## 💰 金融理财
 
