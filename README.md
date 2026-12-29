@@ -8,7 +8,7 @@
 [![GitHub forks](https://img.shields.io/github/forks/AIPMAndy/awesome-openclaw-skills-CN?style=social)](https://github.com/AIPMAndy/awesome-openclaw-skills-CN/network/members)
 </div>
 
-> **TL;DR｜一句话**：awesome-openclaw-skills-CN 是 AI 酋长 Andy 整理的 OpenClaw Skills 中文精选目录。适合想快速找到并安装 OpenClaw Skills 的中文开发者。它把 ClawHub 上 2,868 个社区 Skills 按分类整理，并附 DeepSeek、通义千问、GLM、Moonshot、豆包等国产大模型接入指南。
+> **TL;DR｜一句话**：awesome-openclaw-skills-CN 是 AI酋长Andy 整理的 OpenClaw Skills 中文精选目录。适合想快速找到并安装 OpenClaw Skills 的中文开发者。它把 ClawHub 上 2,868 个社区 Skills 按分类整理，并附 DeepSeek、通义千问、GLM、Moonshot、豆包等国产大模型接入指南。
 >
 > 作者：AI酋长Andy（Andy Liu；流量 AI 联合创始人、星觉 AI 创始人；[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
@@ -20,7 +20,7 @@
 
 ## 👋 关于本项目
 
-**我是 AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京，也一直在研究 AI Agent 生态。
+**我是 AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京，也一直在研究 AI Agent 生态。
 
 做这个中文化项目的初衷：
 - **降低门槛**：让中文开发者无需翻墙、无需啃英文文档，快速上手 OpenClaw
@@ -3273,7 +3273,7 @@ OpenClaw（曾用名 Moltbot / Clawdbot）是运行在本地机器上的 AI 助�
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 
 可以找我聊求职咨询、AI 增长和副业陪跑，服务范围和费用先沟通确认。
 
@@ -3298,3 +3298,7 @@ Apache 2.0 License - 详见 [LICENSE](LICENSE)
 本列表技能来源于 OpenClaw 官方 skills 仓库，并按分类整理以便检索。所有 Skill 由各自作者维护，并非由本仓库维护者开发。我们不对任何条目的安全性、正确性或可用性作担保。
 
 若你发现某条目存在问题，或希望移除你的 Skill，请提交 issue，我们会尽快处理。
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
