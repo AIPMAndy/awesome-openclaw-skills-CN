@@ -41,6 +41,7 @@
 | [yt-dlp-downloader-skill](https://github.com/openclaw/skills/tree/main/skills/apollo1234/yt-dlp-downloader-skill/SKILL.md) | 下载 YouTube、Bilibili 等视频 |
 | [content-creator](https://github.com/clawto/content-creator) | 🎨 多平台热点聚合、爆款标题生成、最佳发布时间 |
 | [bilibili-zhihu-ops](https://github.com/clawto/bilibili-zhihu-ops) | 📺 B站/知乎自动化运营：视频数据分析、弹幕词云、内容优化 |
+| [xiaohongshu-note-to-text](https://clawhub.ai/jackchew7143/skills/xiaohongshu-note-to-text) | 📕 小红书笔记转文字：图文笔记每张图里的字、正文、标签和分享页热评，视频笔记给口播逐字稿；同作者另有抖音、B站、微博、头条链接转文字的 Skill（[作者主页](https://clawhub.ai/jackchew7143)，服务 [LinkDigest](https://linkdigest.dev/zh/ai-agent?ref=openclaw-cn)，`clawhub install xiaohongshu-note-to-text`） |
 
 ## 🔍 搜索服务
 
